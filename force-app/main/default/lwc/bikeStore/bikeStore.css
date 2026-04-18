@@ -1,0 +1,13 @@
+:host {
+    display: block;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.title {
+    margin-bottom: 16px;
+    font-weight: 600;
+}
